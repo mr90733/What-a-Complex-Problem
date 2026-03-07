@@ -1,7 +1,45 @@
 #include <iostream>
-
 #include "src/complex.hpp"
 
-int main() {
-  std::cout << complex() << std::endl;
+using namespace std;
+
+int main()
+
+{
+    ComplexNumber numberA(2.5, 7.7);
+
+    ComplexNumber numberB(1.2, 5.6);
+
+    ComplexNumber sum = numberA.addition(numberB);
+
+    sum.prettyPrint();
+
+    cout << endl;
+
+    ComplexNumber difference = numberA.subtraction(numberB);
+
+    difference.prettyPrint();
+
+    cout << endl;
+
+    ComplexNumber negative = numberA.negation();
+
+    negative.prettyPrint();
+
+    cout << endl;
+
+    ComplexNumber conj = numberA.conjugation();
+
+    conj.prettyPrint();
+
+    cout << endl;
+
+    float Magnitude = numberA.magnitude();
+
+    cout << Magnitude << endl;
+
+    cout << numberA.real() << endl;
+    cout << numberA.imaginary() << endl;
+
+    return 0;
 }
