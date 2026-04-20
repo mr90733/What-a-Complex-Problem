@@ -10,20 +10,29 @@ public:
 
     ComplexNumber(float r, float i);
 
-    ComplexNumber addition(ComplexNumber otherNumber) const;
+    [[nodiscard]] ComplexNumber addition(ComplexNumber otherNumber) const;
 
-    ComplexNumber subtraction(ComplexNumber otherNumber) const;
+    [[nodiscard]] ComplexNumber subtraction(ComplexNumber otherNumber) const;
 
-    ComplexNumber negation() const;
+    [[nodiscard]] ComplexNumber negation() const;
 
-    ComplexNumber conjugation() const;
+    [[nodiscard]] ComplexNumber conjugation() const;
 
 
-    float magnitude() const;
+    [[nodiscard]] float magnitude() const;
 
-    float real() const;
+    [[nodiscard]] float real() const;
 
-    float imaginary() const;
+    [[nodiscard]] float imaginary() const;
 
     void prettyPrint() const;
+
+    // Calculate the Phase
+    [[nodiscard]] float phase() const;
+
+    // Multiplication and Division
+    [[nodiscard]] ComplexNumber multiplication(ComplexNumber other) const;
+
+    [[nodiscard]] ComplexNumber division(ComplexNumber other) const;
+
 };

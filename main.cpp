@@ -41,5 +41,23 @@ int main()
     cout << numberA.real() << endl;
     cout << numberA.imaginary() << endl;
 
+    //Add-ons
+
+    ComplexNumber product = numberA.multiplication(numberB);
+
+    product.prettyPrint();
+
+    cout << endl;
+
+    ComplexNumber quotient = numberA.division(numberB);
+
+    quotient.prettyPrint();
+
+    cout << endl;
+
+    float phase = numberA.phase();
+
+    cout << phase << endl;
+
     return 0;
 }
